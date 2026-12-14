@@ -32,8 +32,12 @@ events:
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
+        street: "545 Aldo Ave, #24"
+        postal_code: "95054"
+        locality: "Santa Clara"
+        region: "CA"
+        country: "USA"
         geom: "-121.9461804;37.3858524"
-        origin_id: "nominatim:10292426936"
         type: "house"
         timezone: "America/Los_Angeles"
       options:
@@ -71,8 +75,12 @@ events:
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
+        street: "545 Aldo Ave, #24"
+        postal_code: "95054"
+        locality: "Santa Clara"
+        region: "CA"
+        country: "USA"
         geom: "-121.9461804;37.3858524"
-        origin_id: "nominatim:10292426936"
         type: "house"
         timezone: "America/Los_Angeles"
       options:
@@ -80,7 +88,7 @@ events:
         show_end_time: true
         comment_moderation: "CLOSED"
   - id: Infra Interest Group
-    dtstart: "2026-10-04T17:30:00"
+    dtstart: "2026-10-04T19:00:00"
     timezone: "America/Los_Angeles"
     duration_minutes: 90
     rrule:
@@ -88,7 +96,7 @@ events:
       interval: 1
       byweekday: [TH]
       bysetpos: 3
-    upcoming_count: 3
+    upcoming_count: 2
     organizer_actor_id: "17"
     attributed_to:
       id: "6"
@@ -118,8 +126,12 @@ events:
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
+        street: "545 Aldo Ave, #24"
+        postal_code: "95054"
+        locality: "Santa Clara"
+        region: "CA"
+        country: "USA"
         geom: "-121.9461804;37.3858524"
-        origin_id: "nominatim:10292426936"
         type: "house"
         timezone: "America/Los_Angeles"
       options:
