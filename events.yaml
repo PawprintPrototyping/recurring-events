@@ -125,4 +125,4 @@ events:
       options:
         show_start_time: true
         show_end_time: true
-        comment_moderation: "OPEN"
+        comment_moderation: "MODERATED"
