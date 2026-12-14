@@ -83,3 +83,46 @@ events:
         show_start_time: true
         show_end_time: true
         comment_moderation: "CLOSED"
+  - id: Infra Interest Group
+    dtstart: "2026-10-04T17:30:00"
+    timezone: "America/Los_Angeles"
+    duration_minutes: 90
+    rrule:
+      freq: MONTHLY
+      interval: 1
+      byweekday: [TH]
+      bysetpos: 3
+    upcoming_count: 10
+    organizer_actor_id: "17"
+    attributed_to:
+      id: "6"
+      preferred_username: "space"
+    template:
+      title: "Space and Event Project Build Night"
+      description: |
+        <p>Infra-Interest meeting for {{occurrence_date}}</p>
+        <p>Come learn Linux skills, how to host your own website and applications at home on commodity hardware, and apply those skills hands-on to make the equipment at the space better for everyone and easier to use.</p>
+        <p>Join the discussion: <a href="https://t.me/+F8KkneDKQFgxZTdh">pawprint-infra-interest group on Telegram</a>.
+        <p>Hosted by Rechner.</p>
+      visibility: "PUBLIC"
+      join_options: "FREE"
+      status: "CONFIRMED"
+      draft: false
+      category: "MEETING"
+      tags: ["makerspace", "hackerspace", "linux", "homelab"]
+      phone_address: null
+      external_participation_url: "https://jitsi.hamburg.ccc.de/pp-infra-interest"
+      picture_media_uuid: "49dfa5b9-75fd-43a1-abce-cab411d37be6"
+      language: "en"
+      physical_address:
+        description: "Pawprint Prototyping"
+        street: "545 Aldo Ave, #24"
+        postal_code: "95054"
+        locality: "Santa Clara"
+        region: "CA"
+        country: "USA"
+        timezone: "America/Los_Angeles"
+      options:
+        show_start_time: true
+        show_end_time: true
+        comment_moderation: "OPEN"
