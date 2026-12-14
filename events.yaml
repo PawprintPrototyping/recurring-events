@@ -92,13 +92,13 @@ events:
       interval: 1
       byweekday: [TH]
       bysetpos: 3
-    upcoming_count: 10
+    upcoming_count: 3
     organizer_actor_id: "17"
     attributed_to:
       id: "6"
       preferred_username: "space"
     template:
-      title: "Space and Event Project Build Night"
+      title: "Infra-Interest Group"
       description: |
         <p>Infra-Interest meeting for {{occurrence_date}}</p>
         <p>Come learn Linux skills, how to host your own website and applications at home on commodity hardware, and apply those skills hands-on to make the equipment at the space better for everyone and easier to use.</p>
