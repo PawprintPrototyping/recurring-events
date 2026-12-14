@@ -31,6 +31,11 @@ events:
       phone_address: null
       external_participation_url: null
       picture_media_uuid: null
+      metadata:
+        - key: "mz:visio:jitsi_meet"
+          title: "Jitsi Meet"
+          value: "https://meet.example.com/example-meeting"
+          type: "STRING"
       language: "en"
       physical_address:
         description: "Example venue"

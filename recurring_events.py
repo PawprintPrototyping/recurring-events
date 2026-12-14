@@ -1207,6 +1207,7 @@ def generate_occurrences(
             tokens: dict[str, str] = {
                 "event_id": definition.id,
                 "occurrence_date": starts_at.date().isoformat(),
+                "occurrence_year": f"{starts_at.year:04d}",
                 "occurrence_start_local": starts_at.isoformat(timespec="seconds"),
                 "occurrence_start_utc": format_datetime(starts_at),
                 "occurrence_end_local": ends_at.isoformat(timespec="seconds"),

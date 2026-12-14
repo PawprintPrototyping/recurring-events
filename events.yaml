@@ -32,11 +32,9 @@ events:
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
-        street: "545 Aldo Ave, #24"
-        postal_code: "95054"
-        locality: "Santa Clara"
-        region: "CA"
-        country: "USA"
+        geom: "-121.9461804;37.3858524"
+        origin_id: "nominatim:10292426936"
+        type: "house"
         timezone: "America/Los_Angeles"
       options:
         show_start_time: true
@@ -73,11 +71,9 @@ events:
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
-        street: "545 Aldo Ave, #24"
-        postal_code: "95054"
-        locality: "Santa Clara"
-        region: "CA"
-        country: "USA"
+        geom: "-121.9461804;37.3858524"
+        origin_id: "nominatim:10292426936"
+        type: "house"
         timezone: "America/Los_Angeles"
       options:
         show_start_time: true
@@ -101,6 +97,7 @@ events:
       title: "Infra-Interest Group"
       description: |
         <p>Infra-Interest meeting for {{occurrence_date}}</p>
+        <p><a href="https://wikijs.pawprintprototyping.org/interest-groups/infra-interest/minutes/{{occurrence_year}}/{{occurrence_date}}-infra-interest-minutes">Meeting Agenda</a>
         <p>Come learn Linux skills, how to host your own website and applications at home on commodity hardware, and apply those skills hands-on to make the equipment at the space better for everyone and easier to use.</p>
         <p>Join the discussion: <a href="https://t.me/+F8KkneDKQFgxZTdh">pawprint-infra-interest group on Telegram</a>.
         <p>Hosted by Rechner.</p>
@@ -111,16 +108,19 @@ events:
       category: "MEETING"
       tags: ["makerspace", "hackerspace", "linux", "homelab"]
       phone_address: null
-      external_participation_url: "https://jitsi.hamburg.ccc.de/pp-infra-interest"
+      external_participation_url: null
       picture_media_uuid: "cc42a2fb-9cb2-431c-8524-d46d8d0cbd20"
+      metadata:
+        - key: "mz:visio:jitsi_meet"
+          title: "Jitsi Meet"
+          value: "https://jitsi.hamburg.ccc.de/pp-infra-interest"
+          type: "STRING"
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
-        street: "545 Aldo Ave, #24"
-        postal_code: "95054"
-        locality: "Santa Clara"
-        region: "CA"
-        country: "USA"
+        geom: "-121.9461804;37.3858524"
+        origin_id: "nominatim:10292426936"
+        type: "house"
         timezone: "America/Los_Angeles"
       options:
         show_start_time: true

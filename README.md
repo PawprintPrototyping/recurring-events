@@ -63,9 +63,19 @@ A run captures the current time and excludes occurrences starting at or before i
 
 To manually reschedule one occurrence, add its original scheduled local datetime to `skip_starts`, commit the configuration, and wait for it to reach the workflow before changing the event in Mobilizon. The script will not recreate that original occurrence. The moved event remains a manual one-off and is not updated by this script.
 
-Template strings include `{{event_id}}`, `{{occurrence_date}}`, `{{occurrence_start_local}}`, `{{occurrence_start_utc}}`, and `{{occurrence_end_local}}`.
+Template strings include `{{event_id}}`, `{{occurrence_date}}`, `{{occurrence_year}}`, `{{occurrence_start_local}}`, `{{occurrence_start_utc}}`, and `{{occurrence_end_local}}`.
 
 Optional template keys are `visibility` (`PUBLIC`, `UNLISTED`, `RESTRICTED`, or `PRIVATE`), `join_options` (`FREE`, `RESTRICTED`, `INVITE`, or `EXTERNAL`), `status` (`TENTATIVE`, `CONFIRMED`, or `CANCELLED`), `draft`, `category`, `tags`, `online_address`, `phone_address`, `external_participation_url`, `picture_media_uuid`, `language`, `physical_address`, `options`, `metadata`, and `contacts`. `picture_media_uuid` must refer to media uploaded before this script runs.
+
+`metadata` is a list of entries with `key`, `value`, and optional `title` and `type` (`STRING`, `INTEGER`, or `BOOLEAN`). Strings support the template tokens above. For example, this attaches a Jitsi Meet link, which Mobilizon displays as a video-conference link:
+
+```yaml
+metadata:
+  - key: "mz:visio:jitsi_meet"
+    title: "Jitsi Meet"
+    value: "https://meet.example.com/example-meeting"
+    type: "STRING"
+```
 
 `physical_address` accepts `geom`, `street`, `locality`, `postal_code`, `region`, `country`, `description`, `type`, `url`, `id`, `origin_id`, and `timezone`. `geom` is a [WGS-84](https://en.wikipedia.org/wiki/World_Geodetic_System) `longitude;latitude` value. `options` accepts `maximum_attendee_capacity`, `remaining_attendee_capacity`, `show_remaining_attendee_capacity`, `anonymous_participation`, `offers`, `participation_conditions`, `attendees`, `program`, `comment_moderation`, `show_participation_price`, `hide_number_of_participants`, `show_start_time`, `show_end_time`, `hide_organizer_when_group_event`, and `is_online`. The script always sets `options.timezone` to the event timezone.
 
