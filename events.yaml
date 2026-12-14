@@ -112,7 +112,7 @@ events:
       tags: ["makerspace", "hackerspace", "linux", "homelab"]
       phone_address: null
       external_participation_url: "https://jitsi.hamburg.ccc.de/pp-infra-interest"
-      picture_media_uuid: "49dfa5b9-75fd-43a1-abce-cab411d37be6"
+      picture_media_uuid: "cc42a2fb-9cb2-431c-8524-d46d8d0cbd20"
       language: "en"
       physical_address:
         description: "Pawprint Prototyping"
